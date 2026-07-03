@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator Margin</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="container-navbar">
+      <ul class="ul-navbar">
+        <li class="li-navbar"><a href="#">Bantuan</a></li>
+        <li class="li-navbar"><a href="#">Tentang</a></li>
+        <li class="li-navbar"><a href="#">Kontak</a></li>
+      </ul>
+    </nav>
+    <div class="card">
+      <header><h1>hitung harga jual produk.</h1></header>
+      <p>Modal Produk "Rp":</p>
+      <input type="number" class="kolom-modal"  id="inputModal" />
+      <p>Margin "%":</p>
+      <input type="number" class="kolom-modal" id="inputMargin" />
+      <span> <button class="btn" id="btnHitung">Hitung</button> </span>
+      <span> <button class="btn1" id="btnReset">Reset</button> </span>
+        <h2>Hasil:</h2>
+        <p>Harga jual:
+          <span id="hasilHarga"></span>
+        </p>
+      <p>Kategori Margin:
+        <strong id="hasilKategori"></strong>
+      </p>
+    </div>
+
+    <footer><p>&copy; 2026 rudy. All rights reserved.</p></footer>
+    <script src="main.js"></script>
+  </body>
+</html>
